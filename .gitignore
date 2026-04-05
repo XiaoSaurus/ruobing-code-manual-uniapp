@@ -1,0 +1,15 @@
+# GitIgnore
+node_modules/
+dist/
+unpackage/
+*.log
+.DS_Store
+
+# H5构建
+h5/
+
+# 微信小程序
+mp-weixin/
+
+# uniapp
+*.log
